@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+  <title>Privacy · Deen Note</title>
+  <meta name="description" content="What Deen Note keeps on your device, and the few things that leave it.">
+  <style>
+    :root { color-scheme: light dark; --page: #fafaf9; --ink: #292524; --quiet: #57534e; --line: #e7e5e4; }
+    @media (prefers-color-scheme: dark) { :root { --page: #1c1917; --ink: #f5f5f4; --quiet: #a8a29e; --line: #44403c; } }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 38rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+    h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .25rem; }
+    h2 { font-size: 1.125rem; line-height: 1.35; margin: 2.25rem 0 .5rem; }
+    p, ul { margin: .75rem 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .35rem 0; }
+    a { color: inherit; text-underline-offset: 2px; }
+    .when, footer { color: var(--quiet); font-size: .875rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy</h1>
+  <p class="when">Deen Note, at deennote.page. Last updated 16 December 2026.</p>
+
+  <p>Deen Note is a note pad that finds Quran verses and hadith as you write. There is no account to make, there are no ads, and it does not track or measure what you do. It has no server of its own that receives your notes.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Your note, the pictures in it, your settings and the search data saved for use without internet are kept in your browser, on your device. Clearing this site's data in your browser deletes them, so download a copy of anything you want to keep.</p>
+
+  <h2>What leaves your device</h2>
+  <ul>
+    <li><strong>Loading the site.</strong> It is hosted on GitHub Pages. GitHub records visitors' IP addresses for security.</li>
+    <li><strong>Smart search.</strong> It needs a one-time download of a language model from Hugging Face, which sees your IP address when you download it. Your searches are worked out on your device and are not sent.</li>
+    <li><strong>The Haleem translation.</strong> If you choose it, the numbers of the verses being shown are sent to Quran.com to fetch the text. No cookies are sent with them.</li>
+    <li><strong>Links.</strong> Links to sites such as quran.com, sunnah.com or Instagram open only when you tap them. Those sites have their own privacy rules.</li>
+  </ul>
+
+  <h2>Google Drive</h2>
+  <p>Google is contacted only if you choose something that uses Drive: <strong>Open from Drive</strong>, or the <strong>Google Drive</strong> button that saves the note to your Drive. Google's sign-in window and file picker then load from Google, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+  <ul>
+    <li><strong>What Deen Note can see.</strong> Only the files you pick, and the files it makes in your Drive. It asks Google for the narrow "drive.file" permission, so it cannot look through the rest of your Drive.</li>
+    <li><strong>Open from Drive.</strong> The file you pick is read straight from Google into your browser and becomes your note on this device.</li>
+    <li><strong>Saving to Drive.</strong> When you press <strong>Upload to Google Drive</strong>, your note is sent to your own Drive as a Word (.docx) file with the name you chose. While saving is on, each change you make is sent to that same file a moment after you stop typing, and Deen Note now and then asks Google whether the file was changed in Google Docs, so that it never writes over a change made there. It does this only while the page is open. The pictures in your note are part of the file.</li>
+    <li><strong>Where it goes.</strong> The file is yours, in your Drive. It is not sent anywhere else, sold, used for advertising, or read by anyone at Deen Note.</li>
+    <li><strong>Stopping.</strong> <strong>Stop saving to Drive</strong> ends it at once. The file stays in your Drive until you delete it there. Starting a new note or opening another file also ends it, so the new note is never written over the old file. Deen Note keeps, on your device, only the file's id, its name and a fingerprint of its content so that it can find the file again.</li>
+    <li><strong>Sign-in.</strong> Google gives the page a temporary pass, good for about an hour. Deen Note keeps it only while the page is open and does not save it, so after that you tap <strong>Continue saving</strong> to sign in again.</li>
+    <li><strong>Removing access.</strong> You can remove Deen Note at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+  <p>Deen Note's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Changes and questions</h2>
+  <p>If what Deen Note does with data changes, this page changes first, with a new date. Questions: <a href="https://www.instagram.com/madebyhafiz/">@madebyhafiz on Instagram</a>.</p>
+
+  <footer><a href="/">Back to Deen Note</a></footer>
+</main>
+</body>
+</html>
