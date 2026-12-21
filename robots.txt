@@ -1,2 +1,10 @@
+# Deen Note (https://deennote.page): a notepad for Islamic lessons, with the Quran and hadith you can look up as you write.
+# Every page is open to search engines and to the assistants that read the web. The three folders below are the app's own data files
+# (about 80 MB of JSON, fetched by the app as it needs them), which are of no use to a crawler and only cost bandwidth.
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /data/
+Disallow: /quran/
+Disallow: /hadith-ar/
+
+Sitemap: https://deennote.page/sitemap.xml

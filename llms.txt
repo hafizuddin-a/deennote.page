@@ -1,0 +1,19 @@
+# Deen Note
+
+> A free notepad for Islamic lessons. Type @quran or @hadith in a note, then a few words or a number, and the verse or hadith goes in with its source. There is no account and no ads. Notes stay on the device, it works offline once opened, and it can be installed on a phone. Saving a copy to the person's own Google Drive is optional.
+
+Deen Note is a web app at https://deennote.page/. It inserts Quran verses in Arabic with the Saheeh International translation, and hadith from Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami at-Tirmidhi, Sunan an-Nasa'i, Sunan Ibn Majah and An-Nawawi's Forty, each with its number, grade and a link to sunnah.com. Fourteen short codes such as @saw and @ra turn into the Arabic honorific signs. Notes download as Markdown or Word files.
+
+## Guides
+
+- [How to take notes in an Islamic class](https://deennote.page/take-notes-in-islamic-class/): What to prepare, what to write, how to add verses and hadith, and a template to copy.
+- [Put a Quran verse in your notes](https://deennote.page/quran-in-your-notes/): Type @quran with a place or a few words and the verse goes in, in Arabic with its English.
+- [Find a hadith and quote it in your notes](https://deennote.page/hadith-in-your-notes/): Type @hadith with a few words or a number and the hadith goes in with its source and grade.
+- [How to cite a hadith and a Quran verse](https://deennote.page/how-to-cite-hadith-and-quran/): The plain form of a reference for a verse and a hadith, with examples, and what changes in an essay.
+- [Honorific symbols (ﷺ and more)](https://deennote.page/honorifics/): All 14 honorific signs to copy, what each says, and how to type them on a phone or a computer.
+- [Islamic note-taking apps compared](https://deennote.page/islamic-note-taking-apps-compared/): Deen Note, Qirtaas and Maktabook side by side: accounts, Quran, hadith, export and what each is best at.
+
+## The app
+
+- [Deen Note](https://deennote.page/): the notepad itself, nothing to sign up for.
+- [Privacy](https://deennote.page/privacy.html): what stays on the device and the few things that leave it.
