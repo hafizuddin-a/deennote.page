@@ -10,13 +10,14 @@ try {
   /* storage blocked: as the device has it */
 }
 
-// On a first visit the welcome (src/Welcome.tsx) comes up with the logo and, on a computer, a still beside it: both are asked for now, so
-// that they are there when it is. (The same two questions as in Welcome.tsx: not seen yet, and a wide window with a mouse.)
+// A first visit: the welcome's first page is on the page already (public/first.js). It shows the logo and, on a computer, a still beside the
+// words: those come before the app's code. (The same two questions as in Welcome.tsx.)
 try {
-  if (localStorage.getItem('hadith-inline:welcome') === null) {
-    var wanted = ['logo.svg']
-    if (matchMedia('(min-width: 900px) and (pointer: fine)').matches) wanted.push('welcome/desktop/quran-words.webp')
-    wanted.forEach(function (address) {
+  if (localStorage.getItem('hadith-inline:welcome') === null && location.hostname !== 'hafizuddin-a.github.io') {
+    document.documentElement.setAttribute('data-first', '')
+    var pictures = ['logo.svg']
+    if (matchMedia('(min-width: 900px) and (pointer: fine)').matches) pictures.push('welcome/desktop/quran-words.webp')
+    pictures.forEach(function (address) {
       var link = document.createElement('link')
       link.rel = 'preload'
       link.as = 'image'
