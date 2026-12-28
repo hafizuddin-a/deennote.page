@@ -12,6 +12,7 @@
   var first = document.getElementById('first')
   var welcome = html.hasAttribute('data-first')
   if (first && !welcome) first.remove()
+  if (html.hasAttribute('data-framed')) return // (in another site's page: src/framed.ts)
 
   var note, before, draft
   try {
@@ -77,6 +78,13 @@
     var seen = put('before')
     seen.inert = true // (its buttons do nothing yet)
     seen.innerHTML = before.html
+    // where it was being read (a window of another width has its lines elsewhere: the app sees to that)
+    if (before.y && before.w === innerWidth) {
+      var box = before.shell && seen.querySelector('[data-page]')
+      if (box) box.scrollTop = before.y
+      else scrollTo(0, before.y)
+      html.setAttribute('data-placed', Math.round(box ? box.scrollTop : scrollY)) // (moved from there since: by a finger)
+    }
   }
 
   // The welcome's buttons, pressed before the welcome that answers them is here
